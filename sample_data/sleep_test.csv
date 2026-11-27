@@ -1,0 +1,5 @@
+recorded_at,value,unit,bedtime_minute_of_day,wake_minute_of_day,external_record_id,note
+2026-11-20T23:00:00Z,430,min,1380,370,test-sleep-001,TEST_DATA_DO_NOT_TREAT_AS_REAL
+2026-11-21T23:15:00Z,420,min,1395,375,test-sleep-002,TEST_DATA_DO_NOT_TREAT_AS_REAL
+2026-11-22T02:00:00Z,260,min,120,380,test-sleep-003,TEST_DATA_DO_NOT_TREAT_AS_REAL
+2026-11-23T02:30:00Z,245,min,150,395,test-sleep-004,TEST_DATA_DO_NOT_TREAT_AS_REAL
